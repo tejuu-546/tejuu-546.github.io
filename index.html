@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tejaswi | Portfolio</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body {
+    background: #0a0a0a;
+    color: #00ffcc;
+    font-family: 'Courier New', monospace;
+}
+
+.navbar {
+    background: rgba(0,0,0,0.8);
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.terminal {
+    background: rgba(0,0,0,0.7);
+    border: 1px solid #00ffcc;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    box-shadow: 0 0 20px #00ffcc;
+}
+
+.command {
+    color: #00ffcc;
+}
+
+.output {
+    color: #ffffff;
+}
+
+.section {
+    padding: 60px 0;
+}
+
+.glass-card {
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 15px rgba(0,255,204,0.2);
+    transition: 0.3s;
+}
+
+.glass-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px #00ffcc;
+}
+
+a {
+    color: #00ffcc;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-dark fixed-top">
+<div class="container">
+    <span class="navbar-brand">> Tejaswi.dev</span>
+</div>
+</nav>
+
+<!-- HERO TERMINAL -->
+<section class="hero">
+<div class="terminal">
+    <p class="command">> initializing portfolio...</p>
+    <p class="output">Hello, I am <strong>Tejaswi Nagalingam</strong></p>
+    <p class="output">B.Tech Computer Science Student</p>
+    <p class="output">Location: Tenali, Andhra Pradesh</p>
+    <p class="command">> type 'explore' to continue</p>
+    <button onclick="scrollToSection()" class="btn btn-outline-info mt-3">Explore</button>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section container">
+<h3 class="command">> about_me</h3>
+<div class="glass-card mt-3">
+<p>
+Motivated Computer Science student with strong programming and problem-solving skills.
+Interested in software development and data structures.
+</p>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section class="section container">
+<h3 class="command">> skills</h3>
+<div class="row mt-3">
+<div class="col-md-4"><div class="glass-card">HTML</div></div>
+<div class="col-md-4"><div class="glass-card">CSS</div></div>
+<div class="col-md-4"><div class="glass-card">Java</div></div>
+<div class="col-md-4 mt-3"><div class="glass-card">Python</div></div>
+<div class="col-md-4 mt-3"><div class="glass-card">OOP</div></div>
+<div class="col-md-4 mt-3"><div class="glass-card">DBMS</div></div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section container">
+<h3 class="command">> projects</h3>
+
+<div class="glass-card mt-3">
+<h5>AI Study Planner</h5>
+<p>Web app for scheduling, tracking, reminders.</p>
+</div>
+
+<div class="glass-card mt-3">
+<h5>DSA Practice</h5>
+<p>Solving problems on HackerRank & CodeChef.</p>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section class="section container">
+<h3 class="command">> education</h3>
+
+<div class="glass-card mt-3">
+<p>B.Tech CSE - VFSTR (CGPA: 6.6)</p>
+</div>
+
+<div class="glass-card mt-3">
+<p>Intermediate - Tenali</p>
+</div>
+
+<div class="glass-card mt-3">
+<p>SSC - 9.3 CGPA</p>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="section container text-center">
+<h3 class="command">> contact</h3>
+
+<div class="glass-card mt-3">
+<p>Email: tejaswinagalingam@gmail.com</p>
+<p>
+LinkedIn:
+<a href="https://www.linkedin.com/in/tejaswi-nagalingam-908273374" target="_blank">
+Open Profile
+</a>
+</p>
+</div>
+</section>
+
+<footer class="text-center p-3">
+<p>> system.exit(0)</p>
+</footer>
+
+<script>
+function scrollToSection() {
+    document.getElementById("about").scrollIntoView({behavior: "smooth"});
+}
+</script>
+
+</body>
+</html>
